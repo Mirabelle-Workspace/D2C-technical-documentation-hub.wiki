@@ -8,8 +8,7 @@
 
 * [Figma API Integration](https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/wiki/Figma-API-Integration)
 * [Design System Implementation](https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/wiki/Design-System-Implementation)
-* **State Management Strategy** (https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/wiki/State-Management-Strategy)
-
+* [State Management Strategy](https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/wiki/State-Management-Strategy)
 ---
 
 ### Product Management
