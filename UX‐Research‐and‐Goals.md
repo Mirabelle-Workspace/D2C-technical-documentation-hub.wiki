@@ -1,5 +1,3 @@
-# UX Research and Goals
-
 This tool was born out of a specific need identified in the designer-to-developer handover process: the "Translation Gap."
 
 ## The Problem
