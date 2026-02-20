@@ -1,5 +1,3 @@
-# Figma API Integration and Data Transformation
-
 The primary technical challenge of the Design-to-Code Bridge is the transformation of unstructured design data into structured, production-ready code. This document outlines the architectural decisions made to handle the Figma REST API efficiently.
 
 ## Data Orchestration
