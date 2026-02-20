@@ -1,4 +1,4 @@
-# Technical Documentation Home
+# Technical Documentation
 
 Welcome to the technical documentation for the Design-to-Code Bridge. This wiki serves as a comprehensive case study of the UX Engineering process used to build a proprietary design token automation engine.
 
