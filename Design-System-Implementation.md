@@ -1,5 +1,3 @@
-# Design System Implementation
-
 A core requirement of the Design-to-Code Bridge was to create a user interface that reflects the very design systems it manages. This page details the front-end architecture and the selection of the UI tech stack.
 
 ## Architecture Philosophy: Headless UI
