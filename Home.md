@@ -10,9 +10,10 @@ The goal of this project was to eliminate "handover friction" by creating a sing
 ### Core Logic and Integration
 * [Figma API Integration](https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/wiki/Figma-API-Integration): A deep dive into recursive parsing, data normalization, and server-side proxying.
 
-### Architecture and UI (Coming Soon)
-* **Design System Implementation**: Technical details on using Radix UI primitives and Tailwind CSS to build an accessible token editor.
-* **State Management Strategy**: How Zustand is used to handle real-time data transformations without performance degradation.
+### Architecture and UI
+* [Design System Implementation](https://github.com/mirabelledoiron/D2C-technical-documentation-hub/wiki/Design-System-Implementation): Technical details on using Radix UI primitives and Tailwind CSS to build an accessible token editor.
+* [State Management Strategy](https://github.com/mirabelledoiron/D2C-technical-documentation-hub/wiki/State-Management-Strategy): How Zustand is used to handle real-time data transformations without performance degradation.
+* [Information Architecture](https://github.com/mirabelledoiron/D2C-technical-documentation-hub/wiki/Information-Architecture): A map of the user journey and data flow within the Bridge workspace.
 
 ### Product Management
 * [Product Roadmap](https://github.com/mirabelledoiron/design-to-code-bridge-technical-documentation-hub/projects): A look at the current development status and future feature scoping.
