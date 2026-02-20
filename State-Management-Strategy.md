@@ -1,5 +1,3 @@
-# State Management Strategy
-
 To handle the complexity of real-time design token transformation and prevent UI lag during large Figma file imports, I implemented a reactive state management layer using **Zustand**.
 
 ## Architectural Decision: Why Zustand?
