@@ -1,5 +1,3 @@
-# Information Architecture
-
 The Design-to-Code Bridge is organized to mirror the natural workflow of a UX Engineer moving from design discovery to code implementation.
 
 ## Application Map
